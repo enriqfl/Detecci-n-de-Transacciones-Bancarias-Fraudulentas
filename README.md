@@ -3,6 +3,9 @@
 Proyecto final de Machine Learning para clasificar transacciones bancarias como fraudulentas o legítimas.
 
 **Autor:** Enrique Lisandro Flores Brito
+
+**Profesora:** Dra. Lorena Díaz
+
 **Institución:** UAEM - IICBA - CInC (Lic. en Inteligencia Artificial)
 
 ## Descripción
