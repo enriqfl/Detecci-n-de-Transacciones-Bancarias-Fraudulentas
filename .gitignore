@@ -1,0 +1,10 @@
+data/
+*.csv
+
+# Checkpoints de Jupyter Notebook
+.ipynb_checkpoints/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
